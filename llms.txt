@@ -1,0 +1,9 @@
+# /S.S Dental Clinic( Dr Sehrish Shahzad)/
+
+Canonical Origin: https://haseeb-demo.github.io/s-s-dental-clinic-dr-sehrish-shahzad
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/s-s-dental-clinic-dr-sehrish-shahzad/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/s-s-dental-clinic-dr-sehrish-shahzad/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/s-s-dental-clinic-dr-sehrish-shahzad/robots.txt): Crawler rules and permissions.
